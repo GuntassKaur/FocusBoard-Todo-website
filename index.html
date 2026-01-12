@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Focus Board</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <select id="sectionSelector">
+        <option value="work">Work</option>
+        <option value="personal">Personal</option>
+        <option value="others">Others</option>
+      </select>
+      <input type="date" id="taskDate" placeholder="Select a due date">
+      <button onclick="addTask()">Add</button>
+    </div>
+    <div class="theme-selector">
+      <label for="themePicker">Custom Theme: </label>
+      <select id="themePicker" onchange="updateTheme()">
+        <option value="default">Default</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        <option value="purple">Purple</option>
+      </select>
+    </div>
+    <div class="search-input">
+      <input type="text" id="searchInput" placeholder="Search tasks..." onkeydown="searchTasks(event)">
+    </div>
+    <div class="sections">
+      <div id="workSection" class="section" draggable="true">
+        <h2>Work Tasks (<span id="workCount">0</span>)</h2>
+        <ul id="workTasks" class="task-list"></ul>
+      </div>
+      <div id="personalSection" class="section" draggable="true">
+        <h2>Personal Tasks (<span id="personalCount">0</span>)</h2>
+        <ul id="personalTasks" class="task-list"></ul>
+      </div>
+      <div id="othersSection" class="section" draggable="true">
+        <h2>Other Tasks (<span id="othersCount">0</span>)</h2>
+        <ul id="othersTasks" class="task-list"></ul>
+      </div>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>

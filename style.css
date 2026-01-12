@@ -1,0 +1,183 @@
+/* Global Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.5s, color 0.5s;
+  animation: backgroundAnimation 8s infinite alternate linear;
+}
+
+@keyframes backgroundAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body.dark-mode {
+  background-color: #1c1c1c;
+  color: #fff;
+}
+
+/* Custom Theme Styling */
+body.default {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  color: #333;
+}
+
+body.blue {
+  background: linear-gradient(135deg, #83a4d4, #b6fbff);
+  color: #002366;
+}
+
+body.green {
+  background: linear-gradient(135deg, #a8e063, #56ab2f);
+  color: #1b5e20;
+}
+
+body.purple {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #4b0082;
+}
+
+/* Container Styling */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: linear-gradient(to bottom right, #6a11cb, #2575fc); /* Purple to Blue Gradient */
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+.container.dark-mode {
+  background: linear-gradient(to bottom right, #2b5876, #4e4376); /* Dark Blue to Purple Gradient for Dark Mode */
+  box-shadow: none;
+}
+
+h1, h2 {
+  text-align: center;
+  color: inherit;
+  font-weight: bold;
+}
+
+/* Input Styling */
+.task-input, .search-input {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+input[type="text"], input[type="date"], select {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus, input[type="date"]:focus, select:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: 0px 4px 8px rgba(0, 200, 100, 0.3);
+}
+
+/* Buttons Styling */
+button {
+  padding: 10px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s, transform 0.2s ease-in-out;
+}
+
+button:hover {
+  background: #388e3c;
+  transform: scale(1.1);
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+#themeToggle {
+  float: right;
+}
+
+/* Sections Styling */
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section {
+  padding: 15px;
+  border-radius: 15px;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s ease-in-out;
+}
+
+.section:hover {
+  transform: scale(1.03) rotate(1deg);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#workSection {
+  background: rgba(153, 217, 234, 0.8);
+}
+
+#personalSection {
+  background: rgba(255, 182, 193, 0.8);
+}
+
+#othersSection {
+  background: rgba(203, 228, 244, 0.8);
+}
+
+/* Tasks Styling */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.task.completed {
+  background-color: #d9fdd3;
+  text-decoration: line-through;
+}
+
+.task:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Buttons in Tasks */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.delete-btn {
+  background: #ff5252;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.delete-btn:hover {
+  background: #e63939;
+  transform: rotate(-10deg);
+}
